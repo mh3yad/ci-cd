@@ -7,7 +7,8 @@ export class AppController {
 
   @Get()
   getHello(): string {
-    const x = 10;
+    var x = 10;
+    x += 4;
     return this.appService.getHello();
   }
 
